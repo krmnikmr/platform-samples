@@ -1,5 +1,6 @@
 GEM
   remote: https://rubygems.org/
+  remote: https://patch.socket.dev/patch-registry/gem/aa15d822-e7c9-4860-8908-67adaf64b7ab/17143f58-787e-4789-ada0-30bfd2c26dea/
   specs:
     activesupport (7.0.7.2)
       concurrent-ruby (~> 1.0, >= 1.0.2)
@@ -70,6 +71,7 @@ PLATFORMS
 DEPENDENCIES
   json (~> 2.3.0)
   octokit (~> 4.7.0)
+  rack (= 1.6.13)!
   sinatra (~> 1.4.8)
   sinatra_auth_github (~> 1.2.0)
 

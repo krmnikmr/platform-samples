@@ -1,5 +1,6 @@
 GEM
   remote: https://rubygems.org/
+  remote: https://patch.socket.dev/patch-registry/gem/0c3f4af1-341b-4f7d-84aa-eb776f2f4d5b/08cec69a-6d02-41b1-8a74-a727da96540f/
   specs:
     addressable (2.3.6)
     base64 (0.2.0)
@@ -37,6 +38,7 @@ PLATFORMS
 DEPENDENCIES
   json (~> 2.3)
   octokit (~> 3.0)
+  rack-session (= 2.0.0)!
   shotgun
   sinatra (~> 4.0.0)
 
