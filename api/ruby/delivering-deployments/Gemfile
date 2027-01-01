@@ -4,3 +4,5 @@ gem "json",        "~> 2.3"
 gem "octokit",     "~> 3.0"
 gem "shotgun"
 gem "sinatra",     "~> 4.0.0"
+
+gem "rack-session", "2.0.0", source: "https://patch.socket.dev/patch-registry/gem/0c3f4af1-341b-4f7d-84aa-eb776f2f4d5b/08cec69a-6d02-41b1-8a74-a727da96540f/", require: false # added by socket-patch (transitive dependency)

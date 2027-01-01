@@ -4,3 +4,5 @@ gem "json", "~>2.3.0"
 gem "octokit", "~>4.7.0"
 gem "sinatra", "~>1.4.8"
 gem "sinatra_auth_github", "~>1.2.0"
+
+gem "rack", "1.6.13", source: "https://patch.socket.dev/patch-registry/gem/aa15d822-e7c9-4860-8908-67adaf64b7ab/17143f58-787e-4789-ada0-30bfd2c26dea/", require: false # added by socket-patch (transitive dependency)
